@@ -29,7 +29,8 @@
   .facts { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:12px; list-style:none; padding:0; margin:0; }
   .facts li { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
   .facts b { display:block; font-size:22px; }
-  .facts small { color:var(--muted); font-size:15px; }
+  .facts small { color:var(--muted); font-size:15px; display:block; }
+  .facts .detail { margin-top:8px; padding-top:8px; border-top:1px solid var(--line); color:var(--ink); }
   .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:12px; }
   .gallery a { display:block; border-radius:10px; overflow:hidden; background:#ddd; aspect-ratio:4/3; }
   .gallery img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s; }
@@ -71,10 +72,9 @@
 
   <h2>Sobre o imóvel</h2>
   <ul class="facts">
-    <li><b>363 m²</b><small>Terreno (10 x 36 m)</small></li>
-    <li><b>350 m²</b><small>Área construída</small></li>
-    <li><b>10 x 20 m</b><small>Cobertura + salas no fundo</small></li>
     <li><b>Av. do Rio Bonito, 1353</b><small>Endereço</small></li>
+    <li><b>363 m²</b><small>Terreno (10 x 36 m)</small></li>
+    <li><b>350 m²</b><small>Área construída</small><small class="detail">Cobertura de 10 x 20 m + salas no fundo</small></li>
   </ul>
 
   <h2>Fotos</h2>
