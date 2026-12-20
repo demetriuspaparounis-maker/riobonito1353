@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alugo / Vendo – Av. do Rio Bonito, 1353</title>
+<meta name="description" content="Imóvel na Av. do Rio Bonito, 1353. Terreno de 363 m² (10x36), 350 m² construídos. Locação R$ 8.500 · Venda R$ 1.830.000. WhatsApp (11) 96621-9624.">
+<meta property="og:title" content="Alugo / Vendo – Av. do Rio Bonito, 1353">
+<meta property="og:description" content="Terreno 363 m² (10x36) · 350 m² construídos · Locação R$ 8.500 · Venda R$ 1.830.000">
+<meta property="og:image" content="fotos/og.jpg">
+<meta property="og:type" content="website">
+<style>
+  :root { --ink:#1d232b; --muted:#5b6470; --line:#e3e6ea; --bg:#f6f7f9; --accent:#1f5f8b; --wa:#25d366; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  .hero { position:relative; min-height:min(72vh, 640px); display:flex; align-items:flex-end; background:#222 url("fotos/fachada.jpg") center/cover no-repeat; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.05) 35%, rgba(0,0,0,.75)); }
+  .hero-text { position:relative; z-index:1; color:#fff; padding:32px 20px 84px; max-width:1000px; margin:0 auto; width:100%; }
+  .tag { display:inline-block; background:#fff; color:var(--ink); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:14px; padding:6px 12px; border-radius:4px; }
+  h1 { font-size:clamp(28px, 5vw, 48px); margin:12px 0 4px; line-height:1.15; }
+  .hero p { margin:0; font-size:18px; opacity:.92; }
+  main { max-width:1000px; margin:0 auto; padding:28px 20px 100px; }
+  .prices { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:16px; margin-top:-56px; position:relative; z-index:2; }
+  .price { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 22px; box-shadow:0 6px 20px rgba(0,0,0,.08); }
+  .price span { display:block; color:var(--muted); font-size:15px; }
+  .price strong { font-size:30px; color:var(--accent); }
+  h2 { font-size:22px; margin:40px 0 14px; }
+  .facts { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:12px; list-style:none; padding:0; margin:0; }
+  .facts li { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .facts b { display:block; font-size:22px; }
+  .facts small { color:var(--muted); font-size:15px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:12px; }
+  .gallery a { display:block; border-radius:10px; overflow:hidden; background:#ddd; aspect-ratio:4/3; }
+  .gallery img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s; }
+  .gallery a:hover img { transform:scale(1.03); }
+  .contact { background:#fff; border:1px solid var(--line); border-radius:10px; padding:24px; text-align:center; margin-top:40px; }
+  .wa-btn { display:inline-flex; align-items:center; gap:10px; background:var(--wa); color:#fff; text-decoration:none; font-weight:700; font-size:20px; padding:14px 26px; border-radius:999px; }
+  .wa-btn svg { width:28px; height:28px; fill:#fff; }
+  .wa-float { position:fixed; right:18px; bottom:18px; width:60px; height:60px; border-radius:50%; background:var(--wa); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 18px rgba(0,0,0,.25); z-index:10; }
+  .wa-float svg { width:34px; height:34px; fill:#fff; }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:0 20px 30px; }
+  /* lightbox */
+  .lb { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; align-items:center; justify-content:center; z-index:20; }
+  .lb.open { display:flex; }
+  .lb img { max-width:94vw; max-height:90vh; border-radius:6px; }
+  .lb button { position:absolute; background:none; border:0; color:#fff; font-size:40px; cursor:pointer; padding:10px 18px; }
+  .lb .close { top:10px; right:10px; }
+  .lb .prev { left:6px; top:50%; transform:translateY(-50%); }
+  .lb .next { right:6px; top:50%; transform:translateY(-50%); }
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C9 3 3.3 8.7 3.3 15.73c0 2.25.59 4.44 1.71 6.37L3.2 28.8l6.88-1.8a12.7 12.7 0 0 0 5.96 1.5h.01c7.03 0 12.74-5.7 12.74-12.74 0-3.4-1.33-6.6-3.73-9A12.66 12.66 0 0 0 16.04 3zm0 23.33h-.01c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.08 1.07 1.09-3.98-.25-.41a10.55 10.55 0 0 1-1.62-5.57c0-5.85 4.76-10.6 10.62-10.6 2.83 0 5.5 1.1 7.5 3.11a10.53 10.53 0 0 1 3.1 7.5c0 5.85-4.76 10.6-10.56 10.6zm5.82-7.94c-.32-.16-1.89-.93-2.18-1.04-.29-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.56-1.58-.95-.85-1.59-1.89-1.77-2.21-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65s1.14 3.08 1.3 3.29c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="tag">Alugo / Vendo</span>
+    <h1>Imóvel na Avenida do Rio Bonito, 1353</h1>
+    <p>Terreno de 363 m² · 350 m² de área construída</p>
+  </div>
+</header>
+
+<main>
+  <section class="prices">
+    <div class="price"><span>Valor de locação</span><strong>R$ 8.500</strong><span>por mês</span></div>
+    <div class="price"><span>Valor de venda</span><strong>R$ 1.830.000</strong></div>
+  </section>
+
+  <h2>Sobre o imóvel</h2>
+  <ul class="facts">
+    <li><b>363 m²</b><small>Terreno (10 x 36 m)</small></li>
+    <li><b>350 m²</b><small>Área construída</small></li>
+    <li><b>10 x 20 m</b><small>Cobertura + salas no fundo</small></li>
+    <li><b>Av. do Rio Bonito, 1353</b><small>Endereço</small></li>
+  </ul>
+
+  <h2>Fotos</h2>
+  <div class="gallery">
+    <a href="fotos/fachada.jpg"><img src="fotos/fachada.jpg" alt="Fachada do imóvel com cobertura metálica" loading="lazy"></a>
+    <a href="fotos/vista-interna.jpg"><img src="fotos/vista-interna.jpg" alt="Vista de dentro para fora" loading="lazy"></a>
+    <a href="fotos/sala-1.jpg"><img src="fotos/sala-1.jpg" alt="Sala 1" loading="lazy"></a>
+    <a href="fotos/sala-2.jpg"><img src="fotos/sala-2.jpg" alt="Sala 2" loading="lazy"></a>
+  </div>
+
+  <section class="contact">
+    <h2 style="margin-top:0">Informações</h2>
+    <a class="wa-btn" href="https://wa.me/5511966219624?text=Ol%C3%A1!%20Tenho%20interesse%20no%20im%C3%B3vel%20da%20Av.%20do%20Rio%20Bonito%2C%201353." target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#wa"/></svg> 96621-9624
+    </a>
+  </section>
+</main>
+
+<footer>Av. do Rio Bonito, 1353 · Alugo / Vendo</footer>
+
+<a class="wa-float" href="https://wa.me/5511966219624?text=Ol%C3%A1!%20Tenho%20interesse%20no%20im%C3%B3vel%20da%20Av.%20do%20Rio%20Bonito%2C%201353." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg aria-hidden="true"><use href="#wa"/></svg>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada">
+  <button class="close" aria-label="Fechar">&times;</button>
+  <button class="prev" aria-label="Anterior">&#8249;</button>
+  <img alt="">
+  <button class="next" aria-label="Próxima">&#8250;</button>
+</div>
+<script>
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
+    var lb = document.getElementById('lb'), img = lb.querySelector('img'), i = 0;
+    function show(n) { i = (n + links.length) % links.length; img.src = links[i].href; img.alt = links[i].querySelector('img').alt; lb.classList.add('open'); }
+    links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); show(n); }); });
+    lb.querySelector('.close').addEventListener('click', function () { lb.classList.remove('open'); });
+    lb.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+    lb.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) lb.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') lb.classList.remove('open');
+      if (e.key === 'ArrowLeft') show(i - 1);
+      if (e.key === 'ArrowRight') show(i + 1);
+    });
+  })();
+</script>
+</body>
+</html>
