@@ -21,10 +21,12 @@
   h1 { font-size:clamp(28px, 5vw, 48px); margin:12px 0 4px; line-height:1.15; }
   .hero p { margin:0; font-size:18px; opacity:.92; }
   main { max-width:1000px; margin:0 auto; padding:28px 20px 100px; }
-  .prices { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:16px; margin-top:-56px; position:relative; z-index:2; }
+  .prices { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:16px; margin-top:-56px; position:relative; z-index:2; }
   .price { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 22px; box-shadow:0 6px 20px rgba(0,0,0,.08); }
   .price span { display:block; color:var(--muted); font-size:15px; }
   .price strong { font-size:30px; color:var(--accent); }
+  .price .extra { margin:8px 0 0; color:var(--muted); font-size:15px; }
+  .price .extra:first-of-type { margin-top:10px; padding-top:10px; border-top:1px solid var(--line); }
   .note { margin:16px 0 0; padding:14px 18px; background:#fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; font-size:17px; }
   h2 { font-size:22px; margin:40px 0 14px; }
   .facts { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:12px; list-style:none; padding:0; margin:0; }
@@ -67,11 +69,9 @@
 
 <main>
   <section class="prices">
-    <div class="price"><span>Valor de locação</span><strong>R$ 8.500</strong></div>
-    <div class="price"><span>Valor de venda</span><strong>R$ 1.830.000</strong></div>
-    <div class="price"><span>IPTU 2026</span><strong>10 x R$ 1.360</strong></div>
+    <div class="price"><span>Locação</span><strong>R$ 8.500</strong><p class="extra">IPTU 2026: 10 x R$ 1.360</p><p class="extra">Estudo proposta incluindo investimentos em melhorias.</p></div>
+    <div class="price"><span>Venda</span><strong>R$ 1.830.000</strong></div>
   </section>
-  <p class="note">Estudo proposta incluindo investimentos em melhorias.</p>
 
   <h2>Sobre o imóvel</h2>
   <ul class="facts">
